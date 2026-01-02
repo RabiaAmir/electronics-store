@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/electronics-store/static/css/main.e6c13ad2.css",
+    "main.js": "/electronics-store/static/js/main.ab157c32.js",
+    "static/js/453.20359781.chunk.js": "/electronics-store/static/js/453.20359781.chunk.js",
+    "index.html": "/electronics-store/index.html",
+    "main.e6c13ad2.css.map": "/electronics-store/static/css/main.e6c13ad2.css.map",
+    "main.ab157c32.js.map": "/electronics-store/static/js/main.ab157c32.js.map",
+    "453.20359781.chunk.js.map": "/electronics-store/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.ab157c32.js"
+  ]
+}
